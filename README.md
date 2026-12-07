@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/nareshsathe/LeetCode--solu/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/nareshsathe/LeetCode--solu/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/nareshsathe/LeetCode--solu/tree/master/0209-minimum-size-subarray-sum) |
+| [0215-kth-largest-element-in-an-array](https://github.com/nareshsathe/LeetCode--solu/tree/master/0215-kth-largest-element-in-an-array) |
 | [0303-range-sum-query-immutable](https://github.com/nareshsathe/LeetCode--solu/tree/master/0303-range-sum-query-immutable) |
 | [0628-maximum-product-of-three-numbers](https://github.com/nareshsathe/LeetCode--solu/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/nareshsathe/LeetCode--solu/tree/master/0704-binary-search) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/nareshsathe/LeetCode--solu/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/nareshsathe/LeetCode--solu/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/nareshsathe/LeetCode--solu/tree/master/0169-majority-element) |
+| [0215-kth-largest-element-in-an-array](https://github.com/nareshsathe/LeetCode--solu/tree/master/0215-kth-largest-element-in-an-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/nareshsathe/LeetCode--solu/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/nareshsathe/LeetCode--solu/tree/master/0977-squares-of-a-sorted-array) |
 ## Math
@@ -51,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/nareshsathe/LeetCode--solu/tree/master/0169-majority-element) |
+| [0215-kth-largest-element-in-an-array](https://github.com/nareshsathe/LeetCode--solu/tree/master/0215-kth-largest-element-in-an-array) |
 ## Counting
 |  |
 | ------- |
@@ -111,4 +114,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/nareshsathe/LeetCode--solu/tree/master/0278-first-bad-version) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/nareshsathe/LeetCode--solu/tree/master/0215-kth-largest-element-in-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/nareshsathe/LeetCode--solu/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
