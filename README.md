@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/nareshsathe/LeetCode--solu/tree/master/0628-maximum-product-of-three-numbers) |
+| [3894-traffic-signal-color](https://github.com/nareshsathe/LeetCode--solu/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/nareshsathe/LeetCode--solu/tree/master/1929-concatenation-of-array) |
+| [3894-traffic-signal-color](https://github.com/nareshsathe/LeetCode--solu/tree/master/3894-traffic-signal-color) |
 ## Design
 |  |
 | ------- |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/nareshsathe/LeetCode--solu/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3894-traffic-signal-color](https://github.com/nareshsathe/LeetCode--solu/tree/master/3894-traffic-signal-color) |
 ## Interactive
 |  |
 | ------- |
